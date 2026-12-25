@@ -1,6 +1,6 @@
 # Swiggy Sales Analysis using Microsoft Excel
 
-[Download the Excel workbook](./Swiggy_Sales_Analysis.xlsx) · [View the full-size dashboard](./swiggy_sales_dashboard.png)
+[Download the Excel workbook](./Swiggy_sales_analysis.xlsx) · [View the full-size dashboard](./swiggy_sales_dashboard.png)
 
 ## Project Overview
 
@@ -107,12 +107,12 @@ Four slicers support filtering by **Month**, **Food Type**, **State** and **Cate
 | File | Purpose |
 | --- | --- |
 | [README.md](./README.md) | Project overview, methodology and findings |
-| [Swiggy_Sales_Analysis.xlsx](./Swiggy_Sales_Analysis.xlsx) | Source data, PivotTables and interactive dashboard |
+| [Swiggy_sales_analysis.xlsx](./Swiggy_sales_analysis.xlsx) | Source data, PivotTables and interactive dashboard |
 | [swiggy_sales_dashboard.png](./swiggy_sales_dashboard.png) | Static dashboard preview |
 
 ## How to Download and Use the Interactive Excel Dashboard
 
-1. Open the [Excel workbook](./Swiggy_Sales_Analysis.xlsx) on GitHub and select **Download raw file**.
+1. Open the [Excel workbook](./Swiggy_sales_analysis.xlsx) on GitHub and select **Download raw file**.
 2. Open the downloaded workbook in Microsoft Excel and select the **Dashboard** worksheet.
 3. Select **Veg** in the **Food Type** slicer and compare the sales and average price cards with the unfiltered values.
 4. Open **Analyze** to inspect the PivotTables or **Swiggy Data** to review the underlying records.
